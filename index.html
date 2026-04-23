@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10% Magnesium Sulfate 4 gm</title>
+  <style>
+    :root{
+      --navy:#0b4f8a;
+      --blue:#1f78c8;
+      --sky:#eef8ff;
+      --border:#d4e8f8;
+      --text:#18324d;
+      --muted:#5c738a;
+      --white:#fff;
+      --shadow:0 12px 30px rgba(11,79,138,.10);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Segoe UI", Tahoma, sans-serif;
+      color:var(--text);
+      background:linear-gradient(180deg,#f8fcff 0%,#edf6fd 100%);
+      line-height:1.5;
+    }
+    .page{
+      max-width:900px;
+      margin:24px auto;
+      padding:0 18px 32px;
+    }
+    .hero{
+      background:linear-gradient(135deg,var(--navy),var(--blue));
+      color:#fff;
+      border-radius:24px;
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+    .hero-top{
+      display:flex;
+      align-items:center;
+      gap:16px;
+    }
+    .logo{
+      width:100px;height:72px;
+      border-radius:18px;
+      background:rgba(255,255,255,.14);
+      display:flex;align-items:center;justify-content:center;
+      padding:8px;
+      flex:0 0 auto;
+    }
+    .logo img{
+      width:100%;height:100%;object-fit:contain;
+    }
+    h1{
+      margin:0;
+      font-size:clamp(1.4rem,2.8vw,2rem);
+      line-height:1.2;
+    }
+    .subtitle{
+      margin:6px 0 0;
+      color:rgba(255,255,255,.9);
+      font-size:.98rem;
+    }
+    .card{
+      margin-top:18px;
+      background:var(--white);
+      border:1px solid var(--border);
+      border-radius:20px;
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+    .big{
+      background:linear-gradient(135deg,#0e5fa6,#1f85d1);
+      color:#fff;
+      border-radius:18px;
+      padding:20px;
+      text-align:center;
+    }
+    .big .line1{
+      font-size:1.35rem;
+      font-weight:800;
+      margin-bottom:8px;
+    }
+    .big .line2{
+      font-size:1.05rem;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+      margin-top:16px;
+    }
+    .mini{
+      background:var(--sky);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:14px;
+      text-align:center;
+    }
+    .mini .label{
+      color:var(--muted);
+      font-size:.9rem;
+      margin-bottom:6px;
+    }
+    .mini .value{
+      font-size:1.25rem;
+      font-weight:800;
+      color:var(--navy);
+    }
+    .steps{
+      margin:0;
+      padding-left:20px;
+    }
+    .steps li{
+      margin:10px 0;
+    }
+    .note{
+      margin-top:14px;
+      padding:14px 16px;
+      border-left:5px solid var(--blue);
+      background:#f7fbff;
+      border-radius:14px;
+      color:var(--muted);
+    }
+    .footer{
+      margin-top:16px;
+      text-align:center;
+      color:var(--muted);
+      font-size:.9rem;
+    }
+    @media (max-width:700px){
+      .hero-top{align-items:flex-start}
+      .grid{grid-template-columns:1fr}
+      .logo{width:64px;height:64px}
+    }
+    @media print{
+      body{background:#fff}
+      .page{margin:0;max-width:none;padding:0}
+      .hero,.card{box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="logo">
+          <img src="https://lh5.googleusercontent.com/d/1r7PM1ogHIbxskvcauVIYaQOfSHXWGncO" alt="Logo">
+        </div>
+        <div>
+          <h1>วิธีเตรียม 10% Magnesium Sulfate 4 gm จาก <br>50% Magnesium Sulfate 4 gm</h1>
+         
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="big">
+        <div class="line1">ดูด 50% Magnesium Sulfate 8 mL</div>
+        <div class="line2">เจือจางด้วย NSS (0.9% NaCl) 32 mL → ได้ปริมาตรรวม 40 mL<br>= 10% Magnesium Sulfate 4 gm</div>
+      </div>
+
+      <div class="grid">
+        <div class="mini">
+          <div class="label">50% Magnesium Sulfate</div>
+          <div class="value">8 mL (4 Amps)</div>
+        </div>
+        <div class="mini">
+          <div class="label">NSS (0.9% NaCl)</div>
+          <div class="value">32 mL</div>
+        </div>
+        <div class="mini">
+          <div class="label">Final volume</div>
+          <div class="value">40 mL</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 10px;color:var(--navy);font-size:1.15rem;">ขั้นตอนการเจือจาง</h2>
+      <ol class="steps">
+        <li>ดูด <strong>50% Magnesium Sulfate 8 mL(4 Amps)</strong> (เท่ากับ 4 gm)</li>
+        <li>ดูด <strong>NSS (0.9% NaCl) 32 mL ด้วย Syringe 50 mL</strong></li>
+        <li>นำมาผสมกันจะได้ <strong>10% Magnesium Sulfate 4 gm ปริมาตรรวม 40 mL</strong></li>
+      </ol>
+
+      <div class="note">
+        ตรวจสอบคำสั่งแพทย์ก่อนการเตรียม, เตรียมยาด้วยหลักการ Aseptic technique
+      </div>
+    </section>
+
+    <div class="footer">Bangkok Hospital Hat Yai • Pharmacy Department • Update April 2026</div>
+  </div>
+</body>
+</html>
